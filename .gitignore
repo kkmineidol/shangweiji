@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PyStand / PyInstaller build output
+dist/runtime/
+dist/*.exe
+dist/*.int
+dist/launcher.cs
+dist/*.pyc
+dist/app/
+
+# Other
+.qoder/
+
+# Installer output (too large for git, distribute separately)
+installer_output/
+
+# Logs
+logs/
+*.log
+
+# System
+Thumbs.db
+.DS_Store

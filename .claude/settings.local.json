@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Rename-Item *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(& \"C:\\\\Program Files \\(x86\\)\\\\Inno Setup 6\\\\ISCC.exe\" \"C:\\\\Users\\\\13450\\\\Desktop\\\\Software\\\\serial_monitor\\\\serial_monitor\\\\installer.iss\")",
+      "PowerShell(Get-Item \"C:\\\\Users\\\\13450\\\\Desktop\\\\Software\\\\serial_monitor\\\\serial_monitor\\\\dist\\\\SerialMonitor.exe\" | Select-Object Length; & \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2019\\\\Community\\\\MSBuild\\\\Current\\\\Bin\\\\dumpbin.exe\" /headers \"C:\\\\Users\\\\13450\\\\Desktop\\\\Software\\\\serial_monitor\\\\serial_monitor\\\\dist\\\\SerialMonitor.exe\" 2>$null | Select-String \"machine\" | ForEach-Object { $_ }; if \\(-not $?\\) { & \"C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\VC\\\\Auxiliary\\\\Build\\\\dumpbin.exe\" /headers \"C:\\\\Users\\\\13450\\\\Desktop\\\\Software\\\\serial_monitor\\\\serial_monitor\\\\dist\\\\SerialMonitor.exe\" 2>$null | Select-String \"machine\" })",
+      "PowerShell(where.exe python; python --version 2>&1)",
+      "WebFetch(domain:www.python.org)",
+      "WebFetch(domain:github.com)",
+      "PowerShell(Get-Item *)",
+      "PowerShell(Expand-Archive *、)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(pip install *)",
+      "PowerShell(curl.exe -L -o \"$env:TEMP\\\\PyStand64.exe\" \"https://github.com/skywind3000/PyStand/releases/download/v1.42/PyStand64.exe\" --connect-timeout 10 --max-time 30 2>&1)",
+      "PowerShell(& \"$env:TEMP\\\\python-3.14-embed\\\\python.exe\" -m pip install pyserial requests websockets numpy pandas matplotlib pillow seaborn PyQt5 PyQt5-sip 2>&1 | Select-Object -Last 20)",
+      "PowerShell(& \"$env:TEMP\\\\python-3.14-embed\\\\python.exe\" -m pip list 2>&1 | Select-Object -Skip 2)",
+      "PowerShell(& \"$env:TEMP\\\\python-3.14-embed\\\\python.exe\" -c \"import site; print\\(site.getsitepackages\\(\\)\\)\" 2>&1)",
+      "PowerShell(Out-Null *)",
+      "PowerShell($f = Get-Item \"C:\\\\Users\\\\13450\\\\Desktop\\\\Software\\\\serial_monitor\\\\serial_monitor\\\\dist\\\\SerialMonitor.exe\"; Write-Output \"Size: $\\($f.Length\\) bytes\"; $bytes = [System.IO.File]::ReadAllBytes\\($f.FullName\\); $peOffset = [System.BitConverter]::ToUInt16\\($bytes, 0x3C\\); $machine = [System.BitConverter]::ToUInt16\\($bytes, $peOffset + 4\\); switch \\($machine\\) { 0x014C { \"32-bit \\(x86\\)\" } 0x8664 { \"64-bit \\(x64\\)\" } default { \"Unknown: 0x$\\('{0:X4}' -f $machine\\)\" } })"
+    ]
+  }
+}

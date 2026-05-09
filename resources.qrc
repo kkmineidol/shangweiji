@@ -1,0 +1,7 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource>
+        <file>resources/acc.png</file>
+        <file>resources/gyro.png</file>
+    </qresource>
+</RCC>
